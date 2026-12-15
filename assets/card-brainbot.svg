@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180"><style>.p{animation:hop 3s ease-in-out infinite}@keyframes hop{0%,100%{transform:translateX(0)}50%{transform:translateX(56px)}}</style><rect x="1" y="1" width="478" height="178" rx="15" fill="#151517" stroke="#3a3a3d"/>
+    <text x="28" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#2ee66f">FROM SCRATCH</text>
+    <text x="28" y="80" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ededed">brainbot</text>
+    <text x="28" y="116" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8a8a8f">A RAG agent over my own notes, no frameworks,</text>
+    <text x="28" y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8a8a8f">with cited answers and an honest eval.</text>
+    <g transform="translate(372 34)"><rect width="14" height="14" rx="3" fill="none" stroke="#ededed"/><rect x="56" width="14" height="14" rx="3" fill="none" stroke="#ededed"/>
+    <line x1="18" y1="7" x2="52" y2="7" stroke="#3a3a3d" stroke-dasharray="2 4"/><circle class="p" cx="7" cy="7" r="3" fill="#2ee66f"/></g></svg>

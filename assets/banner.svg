@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300"><style>
+    .cl{animation:type 1.1s steps(10) .3s both}
+    @keyframes type{from{width:0}to{width:388.0px}}
+    .cur{animation:move 1.1s steps(10) .3s both, blink 1s step-end 1.4s infinite}
+    @keyframes move{from{transform:translateX(0)}to{transform:translateX(384.0px)}}
+    @keyframes blink{50%{opacity:0}}
+    .fade{opacity:0;animation:in .8s ease-out forwards}
+    .d1{animation-delay:1.5s}.d2{animation-delay:2.1s}.d3{animation-delay:2.7s}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}</style><rect width="1000" height="300" rx="16" fill="#0b0b0c"/>
+    <text x="30" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="64" fill="#2ee66f">›</text>
+    <clipPath id="c"><rect class="cl" x="64" y="48" height="80" width="0"/></clipPath>
+    <text x="64" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="64" font-weight="700" fill="#ededed" clip-path="url(#c)">Noah Jobse</text>
+    <rect class="cur" x="68" y="60" width="6" height="60" fill="#2ee66f"/>
+    <text class="fade d1" x="64" y="170" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#ededed">I build the systems money and data run through,</text>
+    <text class="fade d2" x="64" y="206" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#ededed">and the platform that ships them.</text>
+    <text class="fade d3" x="64" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8a8a8f">full-stack &amp; platform engineer · ledgers · integrations · CI/CD · calgary</text></svg>
